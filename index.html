@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Word Sensor App</title>
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="circle">
+
+<h2>Word Sensor App</h2>
+<input 
+type="text" 
+id="inputText" 
+placeholder="Type here..." 
+oninput="filterWords()"
+>
+
+<button onclick="clearText()">Clear</button>
+
+<div class="output" id="outputText"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
